@@ -2,6 +2,12 @@
 
 # EON COMMANDO
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="eon-commando — EON COMMANDO — a retro run-and-gun platformer in one self-contained HTML file: three eras, five weapons, three bosses, chiptune audio. No dependencies, works offline." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
