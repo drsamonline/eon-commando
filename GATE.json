@@ -1,0 +1,4 @@
+{
+  "$comment": "What is not a page. `src/` holds the fragments `build.py` concatenates into the page (ORDER = 00_head.html, 05_lankit.js, 10_core.js, ...), so `src/00_head.html` is a head fragment and not a document: its `<script src>` and `<link href>` resolve against the built page at the repository root, not against `src/`. Checking the fragment against `src/` reports a build convention as two broken files.",
+  "ignore": ["src/"]
+}
