@@ -1,6 +1,9 @@
 /* Eon Commando service worker — offline play, no network needed after first load */
-var CACHE = 'eon-commando-v2';
-var ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+var CACHE = 'eon-commando-v4';
+var ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
+  // the page loads these; the screenshots and the support block were added after this list
+  './shots/gameplay.png', './shots/boss1.png', './shots/coop.png',
+  './assets/support-portrait.jpg', './assets/upi-qr.svg'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
